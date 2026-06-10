@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case Study: Metra Rainfall Prediction System by Aryan Kushwaha. Time-series regression modeling and meteorological logs data profiling.">
+  <title>Metra Rainfall Forecast Model | Aryan Kushwaha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header always-scrolled" id="header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">
+        Aryan Kushwaha<span class="logo-dot"></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#about" class="nav-link">About & Skills</a>
+        <a href="index.html#projects" class="nav-link">Projects</a>
+        <a href="index.html#repositories" class="nav-link">Repositories</a>
+        <a href="index.html#education" class="nav-link">Education</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+        <a href="resume.pdf" target="_blank" class="nav-link">Resume</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+          <svg class="moon-icon" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.38 5.38 0 0 1-4.4 2.26 5.4 5.4 0 0 1-5.4-5.4c0-1.8 0.9-3.4 2.26-4.4-.44-.06-.9-.1-1.36-.1z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0-5a1 1 0 0 1 1 1v1a1 1 0 0 1-2 0V3a1 1 0 0 1 1-1zm0 16a1 1 0 0 1 1 1v1a1 1 0 0 1-2 0v-1a1 1 0 0 1 1-1zM5.64 5.64a1 1 0 0 1 1.41 0l.7.7a1 1 0 0 1-1.41 1.41l-.7-.7a1 1 0 0 1 0-1.41zm11.31 11.31a1 1 0 0 1 1.41 0l.7.7a1 1 0 0 1-1.41 1.41l-.7-.7a1 1 0 0 1 0-1.41zM3 11a1 1 0 0 1 1 1v0a1 1 0 0 1-2 0v0a1 1 0 0 1 1-1zm16 0a1 1 0 0 1 1 1v0a1 1 0 0 1-2 0v0a1 1 0 0 1 1-1zM5.64 18.36a1 1 0 0 1 0-1.41l.7-.7a1 1 0 0 1 1.41 1.41l-.7.7a1 1 0 0 1-1.41 0zm11.31-11.31a1 1 0 0 1 0-1.41l.7-.7a1 1 0 0 1 1.41 1.41l-.7.7a1 1 0 0 1-1.41 0z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CASE STUDY HERO -->
+  <section class="case-study-hero">
+    <div class="container">
+      <div class="hero-badge" style="color: var(--tech-cyan); background-color: var(--tech-cyan-glow);">Data Modeling / Regression</div>
+      <h1 class="hero-title" style="font-size: 2.8rem; margin-bottom: 0.5rem;">Metra Weather Forecaster</h1>
+      <p class="hero-subtitle" style="margin-left: 0; max-width: 800px; margin-bottom: var(--space-sm);">
+        Building a regression system predicting daily rainfall intensity using time-series logs and atmospheric correlations.
+      </p>
+      <div style="margin-bottom: var(--space-md);">
+        <a href="https://github.com/AryanKushwaha01/rainfall-predicition-system" target="_blank" class="btn btn-secondary" style="padding: 0.5rem 1.2rem; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+          View GitHub Repository
+        </a>
+      </div>
+      
+      <div class="case-study-meta-grid">
+        <div class="case-study-meta-cell">
+          <h5>Core Language</h5>
+          <p>Python</p>
+        </div>
+        <div class="case-study-meta-cell">
+          <h5>Core Libraries</h5>
+          <p>NumPy / Pandas</p>
+        </div>
+        <div class="case-study-meta-cell">
+          <h5>Algorithms</h5>
+          <p>Random Forest / Gradient Boost</p>
+        </div>
+        <div class="case-study-meta-cell">
+          <h5>Target Metrics</h5>
+          <p>Optimized RMSE & MAE</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY PROCESS NAV -->
+  <nav class="process-nav">
+    <div class="container process-nav-list">
+      <button class="process-nav-btn active" data-target="context">1. Problem & Scope</button>
+      <button class="process-nav-btn" data-target="profiling">2. Data Profiling</button>
+      <button class="process-nav-btn" data-target="features">3. Feature Correlations</button>
+      <button class="process-nav-btn" data-target="modeling">4. Regression Modeling</button>
+      <button class="process-nav-btn" data-target="evaluation">5. Model Evaluation</button>
+    </div>
+  </nav>
+
+  <!-- CONTENT -->
+  <main class="container case-study-content">
+    
+    <!-- 1. CONTEXT -->
+    <section class="process-section" id="context">
+      <h3><span>01</span> Problem Statement & Engineering Goals</h3>
+      <div class="process-body">
+        <p>
+          Accurate rainfall forecasting is crucial for regional agricultural scheduling. While modern weather radars exist, many regional centers rely on meteorological logs from standard ground sensors.
+        </p>
+        <p>
+          <strong>The Objective:</strong> Parse historical meteorological dataset files, clean up atmospheric parameters, identify core forecasting feature correlations, and compare regression models to predict rainfall volume.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. DATA PROFILING -->
+    <section class="process-section" id="profiling">
+      <h3><span>02</span> Data Profiling & Cleaning</h3>
+      <div class="process-body">
+        <p>
+          The input log files contained outliers, missing values, and misaligned timestamps. Preprocessing included:
+        </p>
+        <ul>
+          <li><strong>Imputing Null Values:</strong> Using rolling forward-fills for time-continuous atmospheric parameters.</li>
+          <li><strong>Outlier Treatment:</strong> Normalizing pressure indices using standard scaling metrics.</li>
+          <li><strong>Feature Scaling:</strong> Using Min-Max scaling to map raw columns into uniform `[0, 1]` ranges, ensuring distance-based algorithms remain unbiased.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. FEATURE CORRELATIONS -->
+    <section class="process-section" id="features">
+      <h3><span>03</span> Feature Correlation & Selection</h3>
+      <div class="process-body">
+        <p>
+          We calculated a Pearson correlation matrix to understand relationships between target rainfall levels and atmospheric features. High-temperature indices exhibited negative correlation, whereas relative humidity and sea-level pressure gradients showed strong positive prediction indicators.
+        </p>
+        <pre class="code-block">
+# Python correlation profiling code block
+import pandas as pd
+import numpy as np
+
+# Load preprocessed logs
+df = pd.read_csv('weather_logs.csv')
+
+# Compute correlation matrix relative to rainfall
+corr_matrix = df.corr()
+rainfall_corr = corr_matrix['Rainfall'].sort_values(ascending=False)
+print("Forecasting Feature Weights:\n", rainfall_corr)</pre>
+      </div>
+    </section>
+
+    <!-- 4. MODELING -->
+    <section class="process-section" id="modeling">
+      <h3><span>04</span> Regression Algorithm Implementations</h3>
+      <div class="process-body">
+        <p>
+          We evaluated three primary ML regression architectures:
+        </p>
+        <ol>
+          <li><strong>Linear Regression:</strong> Served as a baseline model; however, it failed to resolve non-linear threshold factors.</li>
+          <li><strong>Random Forest Regressor:</strong> A tree-ensemble approach resolving non-linear correlations through bagging partitions.</li>
+          <li><strong>Gradient Boosting Regressor:</strong> Sequentially fits decision tree residuals, minimizing prediction errors across iterations.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. EVALUATION -->
+    <section class="process-section" id="evaluation">
+      <h3><span>05</span> Model Evaluation & Diagnostics</h3>
+      <div class="process-body">
+        <p>
+          Models were evaluated using Root Mean Squared Error (RMSE) and Mean Absolute Error (MAE) metrics. The **Gradient Boosting Regressor** emerged as the top performer, achieving the lowest RMSE value of `0.082`.
+        </p>
+        <div class="grid-2" style="margin-top: 2rem; margin-bottom: 2rem;">
+          <div class="card" style="text-align: center;">
+            <h4 style="font-size: 2.2rem; color: var(--tech-cyan); margin-bottom: 0.5rem;">0.082</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Model Root Mean Squared Error (RMSE)</p>
+          </div>
+          <div class="card" style="text-align: center;">
+            <h4 style="font-size: 2.2rem; color: var(--cyber-purple); margin-bottom: 0.5rem;">0.046</h4>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">Model Mean Absolute Error (MAE)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">Aryan Kushwaha<span class="logo-dot"></span></div>
+      <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.5rem;">
+        Open to Software Developer / Engineer Internships
+      </p>
+      <p style="font-size: 0.75rem;">&copy; 2026 Aryan Kushwaha. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
